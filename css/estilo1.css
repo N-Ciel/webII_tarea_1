@@ -1,0 +1,25 @@
+body{
+    background-color:rgb(106, 105, 106)
+}
+h1{
+    color: blue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+p{
+    background-color:rgb(136, 214, 184);
+    font-family:'Courier New', Courier, monospace;
+    color:rgb(47, 25, 8);
+    border-radius:5px;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.prueba{
+    background-color:cyan;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:30px;
+}
